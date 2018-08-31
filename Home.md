@@ -2,7 +2,7 @@
 * https://www.kaggle.com/c/march-machine-learning-mania-2017
 
 # Dataset
-* https://github.research.its.qmul.ac.uk/ec16544/DACourseWork2017/tree/master/dataset
+* https://github.com/Iviglious/basket_predict_ncaa/tree/master/dataset
 
 # Additional data
 * [Pomeroy College Basketball Ratings(PCBR)](http://kenpom.com)
