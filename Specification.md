@@ -1,0 +1,8 @@
+* Problem statement and hypothesis (Problem description)
+* Description of your data set and how it was obtained (Dataset)
+* Description of any pre-processing steps you took (Dataset)
+* What you learned from exploring the data, including visualisations (Exploration)
+* How you chose which features to use in your analysis (Analysis)
+* Details of your modeling process, including how you selected your models and validated them (Analysis)
+* Your challenges and successes (Result)
+* Possible extensions or business applications of your projectConclusions and key findings (Future work)
